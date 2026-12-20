@@ -124,6 +124,24 @@
   .nav-links a.nav-cta:hover {
     background: linear-gradient(90deg, #32b2ff, #156be8);
   }
+  .nav-links a.nav-cv {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid rgba(41, 197, 255, 0.6);
+    background: rgba(41, 197, 255, 0.12);
+    color: #eaf6ff;
+    margin-left: 4px;
+  }
+  .nav-links a.nav-cv:hover {
+    background: rgba(41, 197, 255, 0.28);
+    border-color: #29c5ff;
+    color: #fff;
+  }
+  .nav-links a.nav-cv svg {
+    width: 14px;
+    height: 14px;
+  }
 
   /* ============ PAGE WRAPPER ============ */
   .container {
@@ -344,6 +362,86 @@
   .btn-ghost:hover {
     background: rgba(255, 255, 255, 0.14);
     border-color: #fff;
+  }
+  .btn-cv {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(41, 197, 255, 0.85);
+    color: #eaf6ff;
+    font-weight: 700;
+    font-size: 0.94rem;
+    text-decoration: none;
+    background: rgba(13, 71, 161, 0.45);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 8px 20px rgba(5, 22, 54, 0.28);
+    transition: transform 0.2s, background 0.2s, border-color 0.2s, box-shadow 0.2s;
+  }
+  .btn-cv:hover {
+    transform: translateY(-2px);
+    background: rgba(41, 197, 255, 0.24);
+    border-color: #6fd8ff;
+    color: #fff;
+    box-shadow: 0 12px 24px rgba(41, 197, 255, 0.28);
+  }
+  .btn-cv svg,
+  .btn-cv-card svg {
+    width: 18px;
+    height: 18px;
+    flex: none;
+  }
+  .contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 22px;
+  }
+  .btn-cv-card {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #0d5bd9, #0a2459);
+    color: #fff;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(10, 36, 89, 0.22);
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  }
+  .btn-cv-card:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(90deg, #156be8, #0e388a);
+    box-shadow: 0 12px 26px rgba(13, 91, 217, 0.3);
+  }
+  .btn-cv-view {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    border: 1.5px solid #9ec0ef;
+    background: #ffffff;
+    color: var(--navy);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s, border-color 0.2s, background 0.2s;
+  }
+  .btn-cv-view:hover {
+    transform: translateY(-2px);
+    border-color: var(--blue);
+    background: #eef5ff;
+  }
+  .btn-cv-view svg {
+    width: 17px;
+    height: 17px;
+    flex: none;
   }
   .hero-year {
     position: absolute;
@@ -1043,6 +1141,8 @@
     <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="6.8" rx="1.6"/><rect x="3" y="13.7" width="18" height="6.8" rx="1.6"/><path d="M7 6.9h.01M7 17.1h.01M11 6.9h6M11 17.1h6"/></symbol>
     <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M6 16v-4M11 16V9M16 16v-7M5 10l5-3 4 2 5-5"/></symbol>
     <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 14a3 3 0 0 1-3 3H8l-4 4V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v8z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
   </defs>
 </svg>
 
@@ -1058,6 +1158,7 @@
       <a href="#projects">Projects</a>
       <a href="#achievements">Achievements</a>
       <a href="#goals">Goals</a>
+      <a href="assets/Sarath_Surendran_CV.pdf" class="nav-cv" download="Sarath_Surendran_CV.pdf"><svg class="i"><use href="#i-download"/></svg>CV</a>
       <a href="#contact" class="nav-cta">Contact</a>
     </div>
   </div>
@@ -1079,6 +1180,7 @@
       <p class="hero-desc">8+ years of experience in IT infrastructure, system administration, enterprise technical support, networking, AWS cloud services and ERP systems.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="#contact">Get in Touch</a>
+        <a class="btn-cv" href="assets/Sarath_Surendran_CV.pdf" download="Sarath_Surendran_CV.pdf"><svg class="i"><use href="#i-download"/></svg>Download CV</a>
         <a class="btn-ghost" href="#experience">View Experience</a>
       </div>
     </div>
@@ -1316,6 +1418,10 @@
           <ul class="langs-mini" aria-label="Languages">
             <li>English</li><li>Malayalam</li><li>Tamil</li><li>Hindi</li><li>Arabic</li>
           </ul>
+          <div class="contact-actions">
+            <a class="btn-cv-card" href="assets/Sarath_Surendran_CV.pdf" download="Sarath_Surendran_CV.pdf"><svg class="i"><use href="#i-download"/></svg>Download CV (PDF)</a>
+            <a class="btn-cv-view" href="assets/Sarath_Surendran_CV.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#i-file"/></svg>View CV</a>
+          </div>
         </div>
         <div class="contact-right">
           <div class="qr-box">
