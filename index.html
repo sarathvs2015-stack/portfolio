@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sarath Surendran – IT Engineer Professional Portfolio 2026</title>
+<meta name="description" content="Professional IT Engineer Portfolio 2026 of Sarath Surendran, Technical Support Engineer &amp; System Administrator in Jeddah, Saudi Arabia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-dark: #051636;
+    --navy: #0a2459;
+    --royal: #0d47a1;
+    --blue: #1565d8;
+    --cyan: #1bb8ff;
+    --sky: #e8f2ff;
+    --bg: #eef4fc;
+    --ink: #0f2042;
+    --muted: #425578;
+    --border: #c9daf2;
+    --font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --script: "Dancing Script", "Segoe Script", "Brush Script MT", cursive;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  svg.i {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  svg.if {
+    fill: currentColor;
+    stroke: none;
+  }
+
+  p { margin: 0; }
+
+  /* ============ STICKY NAV ============ */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(6, 24, 61, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(41, 197, 255, 0.22);
+    box-shadow: 0 6px 24px rgba(5, 22, 54, 0.22);
+  }
+  .topbar-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+  .brand .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #29c5ff;
+    box-shadow: 0 0 10px #29c5ff;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .nav-links a {
+    color: #cfe2ff;
+    text-decoration: none;
+    font-size: 0.84rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    transition: background 0.2s, color 0.2s;
+  }
+  .nav-links a:hover,
+  .nav-links a.active {
+    background: rgba(41, 197, 255, 0.18);
+    color: #ffffff;
+  }
+  .nav-links a.nav-cta {
+    background: linear-gradient(90deg, #1b9dff, #0d5bd9);
+    color: #fff;
+    margin-left: 4px;
+  }
+  .nav-links a.nav-cta:hover {
+    background: linear-gradient(90deg, #32b2ff, #156be8);
+  }
+
+  /* ============ PAGE WRAPPER ============ */
+  .container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  section.band {
+    padding: 36px 0;
+  }
+
+  .card-panel {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ffffff 0%, #f3f8ff 100%);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 44px 48px;
+    box-shadow: 0 14px 38px rgba(10, 36, 89, 0.08);
+  }
+
+  /* Subtle reveal animation on scroll */
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Reusable diagonal top-right cyan/blue ribbon */
+  .accent-corner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 220px;
+    height: 92px;
+    background: linear-gradient(105deg, #27c3ff 0%, #0d5bd9 55%, #07286e 100%);
+    clip-path: polygon(22% 0, 100% 0, 100% 100%, 74% 48%);
+    pointer-events: none;
+    z-index: 2;
+  }
+  .accent-corner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 268px;
+    height: 60px;
+    background: rgba(39, 195, 255, 0.18);
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .panel-inner {
+    position: relative;
+    z-index: 3;
+  }
+
+  h2.tt {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0 0 26px;
+    font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--navy);
+  }
+  h2.tt .h-ico {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #e7f2ff, #d4e6fd);
+    color: var(--navy);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    box-shadow: 0 4px 12px rgba(13, 71, 161, 0.12);
+  }
+  h2.tt svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  /* ============ 1. HERO ============ */
+  .hero-section {
+    position: relative;
+    overflow: hidden;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    background: #06183d url("assets/hero-skyline.jpg") center right / cover no-repeat;
+    color: #fff;
+    padding: 64px 0 72px;
+  }
+  .hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(95deg, rgba(5, 22, 58, 0.94) 0%, rgba(7, 31, 80, 0.78) 46%, rgba(7, 31, 80, 0.18) 100%);
+    z-index: 1;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 680px;
+  }
+  .hero-eb {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #e6f0ff;
+    letter-spacing: 0.02em;
+  }
+  .hero-eb .line {
+    width: 64px;
+    height: 2px;
+    background: #29c5ff;
+    display: inline-block;
+  }
+  .hero-title {
+    margin: 18px 0 14px;
+    font-size: clamp(3rem, 6.2vw, 4.9rem);
+    line-height: 1.0;
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+    text-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  }
+  .hero-title em {
+    display: block;
+    color: #29c5ff;
+    font-style: italic;
+  }
+  .hero-tag {
+    font-size: 1.18rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: #e6f2ff;
+  }
+  .hero-who {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 34px;
+  }
+  .hero-who img {
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 18%;
+    border: 3px solid #29c5ff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+  }
+  .hero-who b {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.15;
+  }
+  .hero-who span {
+    display: block;
+    font-size: 0.96rem;
+    color: #cde2ff;
+    margin-top: 2px;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #27c3ff, #1162db);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.94rem;
+    text-decoration: none;
+    box-shadow: 0 8px 22px rgba(27, 157, 255, 0.35);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(27, 157, 255, 0.45);
+  }
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(255, 255, 255, 0.5);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.94rem;
+    text-decoration: none;
+    background: rgba(6, 24, 61, 0.35);
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: #fff;
+  }
+  .hero-year {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: 4;
+    background: linear-gradient(120deg, #0d62d9, #0844a8);
+    color: #fff;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 800;
+    padding: 10px 32px 10px 56px;
+    clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
+    box-shadow: -8px -6px 24px rgba(0, 0, 0, 0.28);
+  }
+
+  /* ============ 2. ABOUT ME ============ */
+  .about-panel {
+    background: #f8fbff url("assets/about-cloud.jpg") right -10px center / auto 108% no-repeat;
+  }
+  .about-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(248, 251, 255, 0.85) 50%, rgba(248, 251, 255, 0) 74%);
+    z-index: 1;
+  }
+  .about-copy {
+    max-width: 580px;
+  }
+  .about-copy p {
+    font-size: 1.06rem;
+    line-height: 1.75;
+    color: var(--ink);
+  }
+  .about-quote {
+    margin-top: 22px !important;
+    font-size: 1.25rem !important;
+    font-weight: 800;
+    font-style: italic;
+    color: var(--navy) !important;
+    border-left: 4px solid var(--cyan);
+    padding-left: 16px;
+  }
+  .about-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 26px;
+  }
+  .stat-pill {
+    background: #ffffff;
+    border: 1px solid #d0e1f7;
+    border-radius: 14px;
+    padding: 12px 18px;
+    box-shadow: 0 6px 18px rgba(13, 71, 161, 0.08);
+    min-width: 145px;
+  }
+  .stat-pill b {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 900;
+    color: var(--blue);
+    line-height: 1.1;
+  }
+  .stat-pill span {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  /* ============ 3. TECHNICAL SKILLS ============ */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+  }
+  .skills-col {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .skills-col:first-child {
+    padding-right: 36px;
+    border-right: 1.5px solid #cbd9ee;
+  }
+  .skills-col:last-child {
+    padding-left: 36px;
+  }
+  .sk-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .sk-item:hover {
+    background: #edf5ff;
+    transform: translateX(4px);
+  }
+  .sk-ico {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: var(--sky);
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+    flex: none;
+  }
+  .sk-ico svg { width: 24px; height: 24px; }
+  .sk-item b {
+    display: block;
+    font-size: 1.02rem;
+    font-weight: 800;
+    color: var(--navy);
+  }
+  .sk-item small {
+    display: block;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  /* ============ 4. EXPERIENCE ============ */
+  .exp-panel {
+    background: #f8fbff url("assets/experience-servers.jpg") right center / cover no-repeat;
+  }
+  .exp-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(248, 251, 255, 0.9) 56%, rgba(248, 251, 255, 0.14) 86%);
+    z-index: 1;
+  }
+  .tl {
+    position: relative;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 720px;
+  }
+  .tl::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    bottom: 8px;
+    width: 3px;
+    border-radius: 99px;
+    background: linear-gradient(180deg, var(--blue), #8fc0fa);
+  }
+  .job {
+    position: relative;
+  }
+  .job::before {
+    content: "";
+    position: absolute;
+    left: -30px;
+    top: 5px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 4px solid var(--blue);
+  }
+  .job.now::before {
+    background: #27c3ff;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 6px rgba(39, 195, 255, 0.25);
+  }
+  .job .date {
+    display: inline-block;
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--blue);
+    background: #e6f1ff;
+    padding: 2px 10px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+  }
+  .job h3 {
+    margin: 0;
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: var(--navy);
+  }
+  .job .org {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin: 2px 0 8px;
+  }
+  .job ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 0.92rem;
+    color: #243759;
+  }
+  .job li { margin: 4px 0; }
+  .job li::marker { color: var(--cyan); }
+
+  /* ============ 5. EDUCATION ============ */
+  .edu-panel {
+    background: #f2f7fe url("assets/education-cap.jpg") right center / cover no-repeat;
+  }
+  .edu-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.95) 0%, rgba(242, 247, 254, 0.84) 48%, rgba(242, 247, 254, 0.08) 76%);
+    z-index: 1;
+  }
+  .edu-copy {
+    max-width: 560px;
+  }
+  .edu-degree {
+    font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.25;
+  }
+  .edu-univ {
+    margin-top: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .edu-divider {
+    width: 100%;
+    height: 1.5px;
+    background: #c8d7ee;
+    margin: 24px 0 20px;
+  }
+  .edu-sub {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+  .edu-sub .badge {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--blue);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.78rem;
+    font-weight: 900;
+  }
+  .edu-list {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 0.98rem;
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .edu-list li { margin: 6px 0; }
+
+  /* ============ 6. KEY PROJECTS ============ */
+  .projects-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 10px;
+  }
+  .proj {
+    text-align: center;
+    padding: 20px 22px;
+    border-left: 1.5px solid #d5e2f3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.25s;
+  }
+  .proj:first-child { border-left: 0; }
+  .proj:hover { transform: translateY(-5px); }
+  .proj-orb {
+    width: 122px;
+    height: 122px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: radial-gradient(circle at 32% 28%, #3bc8ff 0%, #1063d9 50%, #07225c 100%);
+    box-shadow:
+      0 0 0 8px rgba(39, 195, 255, 0.18),
+      0 0 0 16px rgba(21, 101, 216, 0.08),
+      0 14px 30px rgba(7, 34, 92, 0.32);
+    margin-bottom: 22px;
+  }
+  .proj-orb svg {
+    width: 52px;
+    height: 52px;
+    filter: drop-shadow(0 3px 10px rgba(39, 195, 255, 0.7));
+  }
+  .proj b {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--navy);
+  }
+  .proj p {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 280px;
+  }
+
+  /* ============ 7. ACHIEVEMENTS ============ */
+  .ach-panel {
+    background: #ffffff url("assets/achievements-trophy.jpg") center right / cover no-repeat;
+  }
+  .ach-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 40%);
+    z-index: 1;
+  }
+  .ach-list {
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 0;
+    max-width: 48%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .ach-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.98rem;
+    line-height: 1.5;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .ach-list li .ck {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #27b8ff, #0d5bd9);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 900;
+    flex: none;
+    margin-top: 2px;
+    box-shadow: 0 4px 10px rgba(13, 91, 217, 0.35);
+  }
+
+  /* ============ 8. CORE COMPETENCIES ============ */
+  .comp-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .cp-card {
+    background: #ffffff;
+    border: 1px solid #d5e3f6;
+    border-radius: 16px;
+    padding: 28px 18px;
+    text-align: center;
+    box-shadow: 0 10px 24px rgba(13, 71, 161, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.22s, box-shadow 0.22s;
+  }
+  .cp-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(13, 71, 161, 0.14);
+  }
+  .cp-card svg {
+    width: 38px;
+    height: 38px;
+    color: var(--navy);
+  }
+  .cp-card b {
+    font-size: 1.02rem;
+    font-weight: 800;
+    color: var(--navy);
+  }
+  .cp-card span {
+    font-size: 0.8rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  /* ============ 9. CAREER GOALS ============ */
+  .goals-panel {
+    background: #f5f9ff url("assets/career-goals.jpg") right center / cover no-repeat;
+  }
+  .goals-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.9) 0%, rgba(245, 249, 255, 0.68) 46%, rgba(245, 249, 255, 0) 68%);
+    z-index: 1;
+  }
+  .goals-copy {
+    max-width: 560px;
+  }
+  .goals-copy p {
+    font-size: 1.12rem;
+    line-height: 1.7;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .goals-pill {
+    margin-top: 26px;
+    display: inline-block;
+    padding: 13px 26px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #0b2c6d, #134ca8);
+    color: #fff;
+    font-size: 0.96rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(10, 36, 89, 0.28);
+    transition: transform 0.2s, background 0.2s;
+  }
+  .goals-pill:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(90deg, #0e388a, #1761d4);
+  }
+
+  /* ============ 10. CONTACT ME ============ */
+  .contact-panel {
+    padding: 0;
+    background: linear-gradient(112deg, #ffffff 0%, #f5f9ff 56%, #1c65cf 56.2%, #0a2a66 62%, #06193e 100%);
+  }
+  .contact-wrap {
+    display: grid;
+    grid-template-columns: 1.35fr 0.65fr;
+    align-items: stretch;
+  }
+  .contact-left {
+    padding: 44px 36px 44px 48px;
+  }
+  .contact-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .c-ico {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1b72e8, #0b337d);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    box-shadow: 0 4px 12px rgba(13, 91, 217, 0.28);
+  }
+  .c-ico svg { width: 18px; height: 18px; }
+  .contact-list a {
+    color: var(--ink);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+  .contact-list a:hover {
+    color: var(--blue);
+    text-decoration: underline;
+  }
+  .langs-mini {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+    padding: 0;
+    list-style: none;
+  }
+  .langs-mini li {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--navy);
+    background: #e5effd;
+    border: 1px solid #c5daf7;
+    border-radius: 999px;
+    padding: 5px 14px;
+  }
+  .contact-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 28px;
+    color: #fff;
+    text-align: center;
+  }
+  .qr-box {
+    width: 170px;
+    height: 170px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 10px;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    margin-bottom: 16px;
+  }
+  .qr-box img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    image-rendering: pixelated;
+  }
+  .contact-right span {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #e6f1ff;
+  }
+
+  /* ============ 11. THANK YOU ============ */
+  .thanks-band {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(180deg, #9fc9f5 0%, #d8ebfc 55%, #f3f8ff 100%);
+    text-align: center;
+    padding: 84px 24px 128px;
+  }
+  .thanks-sky {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 140px;
+    pointer-events: none;
+    opacity: 0.92;
+  }
+  .thanks-copy {
+    position: relative;
+    z-index: 2;
+  }
+  .thanks-copy h2 {
+    margin: 0;
+    font-family: var(--script);
+    font-size: clamp(3.4rem, 7vw, 5.4rem);
+    font-weight: 700;
+    line-height: 1.05;
+    color: #092458;
+    text-shadow: 0 2px 12px rgba(255, 255, 255, 0.75);
+  }
+  .thanks-copy p {
+    margin-top: 8px;
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #0f2957;
+  }
+  .thanks-rule {
+    width: 110px;
+    height: 4px;
+    border-radius: 99px;
+    background: linear-gradient(90deg, #1b9dff, #0c4cb5);
+    margin: 18px auto 0;
+  }
+
+  /* ============ 12. FOOTER GLOBE ============ */
+  footer.globe-footer {
+    position: relative;
+    overflow: hidden;
+    background: #051330 url("assets/footer-globe.jpg") left bottom / cover no-repeat;
+    color: #fff;
+    padding: 72px 0;
+  }
+  footer.globe-footer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(5, 19, 48, 0.06) 0%, rgba(5, 19, 48, 0.35) 58%, rgba(5, 19, 48, 0.8) 100%);
+    z-index: 1;
+  }
+  .globe-inner {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  .sign-box {
+    border-left: 3px solid rgba(255, 255, 255, 0.78);
+    padding-left: 22px;
+    text-align: right;
+  }
+  .sign-box span.role {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #dcebff;
+  }
+  .sign-box b {
+    display: block;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 4px 0;
+  }
+  .sign-box span.yr {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #cfe3ff;
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 900px) {
+    .card-panel { padding: 32px 26px; }
+    .skills-grid { grid-template-columns: 1fr; gap: 14px; }
+    .skills-col:first-child { padding-right: 0; border-right: 0; }
+    .skills-col:last-child { padding-left: 0; }
+    .projects-row { grid-template-columns: 1fr; }
+    .proj { border-left: 0; border-top: 1.5px solid #d5e2f3; }
+    .proj:first-child { border-top: 0; }
+    .comp-grid { grid-template-columns: repeat(2, 1fr); }
+    .ach-list { max-width: 100%; }
+    .about-panel::before,
+    .exp-panel::before,
+    .edu-panel::before,
+    .ach-panel::before,
+    .goals-panel::before {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(244, 248, 255, 0.9));
+    }
+    .contact-panel { background: #fff; }
+    .contact-wrap { grid-template-columns: 1fr; }
+    .contact-left { padding: 32px 26px; }
+    .contact-right { background: linear-gradient(135deg, #0d3a8a, #06193e); }
+  }
+  @media (max-width: 600px) {
+    .container { padding: 0 14px; }
+    .topbar-inner { padding: 10px 14px; flex-direction: column; align-items: flex-start; gap: 8px; }
+    .nav-links { justify-content: flex-start; }
+    .nav-links a { font-size: 0.78rem; padding: 5px 9px; }
+    .hero-section { min-height: 440px; padding: 48px 0 64px; }
+    .comp-grid { grid-template-columns: 1fr; }
+    .globe-inner { justify-content: center; }
+    .sign-box { text-align: left; }
+  }
+
+  @media print {
+    .topbar { display: none; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .card-panel { break-inside: avoid; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Reusable SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.8-4.6 4.1-6.8 8.5-6.8s7.7 2.2 8.5 6.8z"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4z"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5a1.5 1.5 0 0 1 1.5-1.5h4A1.5 1.5 0 0 1 15.5 5v2"/><path d="M3 12.5h18" stroke="#fff" stroke-width="1.4"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M12 3 1 8.5 12 14l9-4.5V15h2V8.5L12 3z"/><path d="M5 11.7V16c0 2 3.1 3.6 7 3.6s7-1.6 7-3.6v-4.3L12 15.2l-7-3.5z"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3zM12 1v1M4.2 4.2l.7.7M19.8 4.2l-.7.7M1 10h1.5M21.5 10H23"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 3h10v5a5 5 0 0 1-10 0V3z"/><path d="M7 5H4c0 3 1.4 4.8 3.6 5.2M17 5h3c0 3-1.4 4.8-3.6 5.2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="10.8" y="13" width="2.4" height="4.5"/><rect x="7" y="18" width="10" height="2.6" rx="1"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.4l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.2l-5.8 3.1 1.1-6.5L2.6 9.2l6.5-.9L12 2.4z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M15.5 8.5L21 3M18 3h3v3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.22 2.21z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2C7.6 2 4 5.5 4 9.8 4 15.4 12 22 12 22s8-6.6 8-12.2C20 5.5 16.4 2 12 2zm0 10.6a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path d="M6.5 9.5V18H3.8V9.5h2.7zm-1.35-4a1.55 1.55 0 1 1 0 3.1 1.55 1.55 0 0 1 0-3.1zM20.2 18h-2.7v-4.2c0-1-.4-1.8-1.45-1.8-.8 0-1.25.55-1.45 1.08-.08.19-.1.45-.1.72V18h-2.7V9.5h2.6v1.18c.37-.58 1.05-1.4 2.55-1.4 1.85 0 3.25 1.2 3.25 3.82V18z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5l8 3.2v5.8c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V5.7l8-3.2z"/><path d="M9 12l2 2 4-4.5"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6.5 18a4.2 4.2 0 0 1-.5-8.35A5.8 5.8 0 0 1 17.4 9a4 4 0 0 1-.4 9z"/><path d="M12 15.5v-5M9.5 12.8L12 10.2l2.5 2.6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3l8.5 4.6v8.8L12 21l-8.5-4.6V7.6L12 3z"/><path d="M3.5 7.6L12 12.2l8.5-4.6M12 12.2V21"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13.5" width="4" height="6" rx="1.5"/><rect x="17" y="13.5" width="4" height="6" rx="1.5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.2"/><path d="M2.5 19.5c.6-3.4 3-5.2 6.5-5.2s5.9 1.8 6.5 5.2"/><path d="M16.5 5.2a3.2 3.2 0 0 1 0 6.2M18.2 14.3c1.8.7 2.9 2.3 3.3 5"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4.2 4.2 0 0 0 5.4 5.4L10 21.8a2.1 2.1 0 0 1-3-3l10.1-10.1a4.2 4.2 0 0 0-2.4-2.4z"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="6.8" rx="1.6"/><rect x="3" y="13.7" width="18" height="6.8" rx="1.6"/><path d="M7 6.9h.01M7 17.1h.01M11 6.9h6M11 17.1h6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M6 16v-4M11 16V9M16 16v-7M5 10l5-3 4 2 5-5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 14a3 3 0 0 1-3 3H8l-4 4V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v8z"/></symbol>
+  </defs>
+</svg>
+
+<!-- Sticky Navigation -->
+<nav class="topbar" aria-label="Portfolio navigation">
+  <div class="topbar-inner">
+    <a class="brand" href="#top"><span class="dot"></span>Sarath Surendran</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#goals">Goals</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- 1. HERO -->
+<header class="hero-section" id="top">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eb">IT Engineer <span class="line"></span></div>
+      <h1 class="hero-title">Professional <em>Portfolio</em></h1>
+      <p class="hero-tag">Innovate • Optimize • Deliver</p>
+      <div class="hero-who">
+        <img alt="Portrait of Sarath Surendran" src="data:image/jpeg;base64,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">
+        <div>
+          <b>Sarath Surendran</b>
+          <span>Technical Support Engineer | System Administrator</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#contact">Get in Touch</a>
+        <a class="btn-ghost" href="#experience">View Experience</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-year">2026</div>
+</header>
+
+<!-- 2. ABOUT ME -->
+<section class="band" id="about" aria-labelledby="h-about">
+  <div class="container">
+    <div class="card-panel about-panel reveal">
+      <div class="panel-inner about-copy">
+        <h2 class="tt" id="h-about"><span class="h-ico"><svg class="if"><use href="#i-user"/></svg></span>About Me</h2>
+        <p>IT infrastructure professional with 8+ years of experience across Saudi Arabia and India. Skilled in administering Windows and Linux servers, networking, cloud hosting, and ERP systems to maintain high availability and drive business growth.</p>
+        <p class="about-quote">“Turning Technology into Business Value”</p>
+        <div class="about-stats">
+          <div class="stat-pill"><b>8+</b><span>Years Experience</span></div>
+          <div class="stat-pill"><b>500+</b><span>Users Supported</span></div>
+          <div class="stat-pill"><b>5</b><span>Languages Spoken</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. TECHNICAL SKILLS -->
+<section class="band" id="skills" aria-labelledby="h-skills">
+  <div class="container">
+    <div class="card-panel accent-corner reveal">
+      <div class="panel-inner">
+        <h2 class="tt" id="h-skills"><span class="h-ico"><svg class="if"><use href="#i-gear"/></svg></span>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skills-col">
+            <div class="sk-item">
+              <span class="sk-ico"><svg class="i"><use href="#i-monitor"/></svg></span>
+              <div><b>System Administration</b><small>Windows Server, Linux, Active Directory, DNS, DHCP, Group Policy</small></div>
+            </div>
+            <div class="sk-item">
+              <span class="sk-ico"><svg class="i"><use href="#i-shield"/></svg></span>
+              <div><b>Networking &amp; Security</b><small>TCP/IP, VLAN &amp; VTP, NAT, ACL, OSPF, EIGRP, RIP v2</small></div>
+            </div>
+            <div class="sk-item">
+              <span class="sk-ico"><svg class="i"><use href="#i-cloud"/></svg></span>
+              <div><b>Cloud Computing (AWS)</b><small>EC2, S3, VPC, Route 53, CloudWatch, CloudTrail, SNS, Load Balancing</small></div>
+            </div>
+            <div class="sk-item">
+              <span class="sk-ico"><svg class="i"><use href="#i-globe"/></svg></span>
+              <div><b>Hosting &amp; Domains</b><small>Cloud servers, cPanel, domains, web &amp; email hosting</small></div>
+            </div>
+          </div>
+          <div class="skills-col">
+            <div class="sk-item">
+              <span class="sk-ico"><svg class="i"><use href="#i-box"/></svg></span>
+              <div><b>ERP &amp; Business Applications</b><small>NewPoint ERP, Osus ERP, AMC ERP, inventory management</small></div>
+            </div>
+            <div class="sk-item">
+              <span class="sk-ico"><svg class="i"><use href="#i-headset"/></svg></span>
+              <div><b>Troubleshooting &amp; Support</b><small>Help desk, hardware, printers &amp; scanners, macOS, Microsoft Office</small></div>
+            </div>
+            <div class="sk-item">
+              <span class="sk-ico"><svg class="i"><use href="#i-server"/></svg></span>
+              <div><b>Infrastructure Operations</b><small>Switches, backups, high-availability monitoring &amp; deployment</small></div>
+            </div>
+            <div class="sk-item">
+              <span class="sk-ico"><svg class="i"><use href="#i-chart"/></svg></span>
+              <div><b>Digital Transformation &amp; Training</b><small>Digital Signature Certificates (DSC), e-Office &amp; e-District rollouts</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PROFESSIONAL EXPERIENCE -->
+<section class="band" id="experience" aria-labelledby="h-exp">
+  <div class="container">
+    <div class="card-panel exp-panel reveal">
+      <div class="panel-inner">
+        <h2 class="tt" id="h-exp"><span class="h-ico"><svg class="if"><use href="#i-brief"/></svg></span>Professional Experience</h2>
+        <div class="tl">
+          <div class="job now">
+            <span class="date">Aug 2024 – Present</span>
+            <h3>Technical Support Engineer / System Administrator</h3>
+            <div class="org">Arabian Motors Co. Ltd · Jeddah, Saudi Arabia</div>
+            <ul>
+              <li>Administer Windows Server, Linux, Active Directory, DNS, DHCP and Group Policy.</li>
+              <li>Manage local and cloud servers, workstations, printers, switches and network devices.</li>
+              <li>Support ERP, users and inventory systems for high availability, and test AMC ERP prior to rollout.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <span class="date">Mar 2019 – Jul 2024</span>
+            <h3>Technical Support Engineer: e-District, e-Office, UIDAI State Portal</h3>
+            <div class="org">Kerala State IT Mission (KSITM) · Thiruvananthapuram, India</div>
+            <ul>
+              <li>Supported 500+ users across government departments and reduced recurring technical issues.</li>
+              <li>Trained department teams on e-District and e-Office applications.</li>
+              <li>Installed Digital Signature Certificates (DSC) and set up the Election Control Center network.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <span class="date">May 2018 – Feb 2019</span>
+            <h3>System Engineer: LRD Government of Kerala Project</h3>
+            <div class="org">Accel Frontline Limited · Ernakulam, India</div>
+            <ul>
+              <li>Delivered AMC service support for the Revenue Department in Pathanamthitta.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <span class="date">Dec 2017 – May 2018</span>
+            <h3>Junior System Administrator</h3>
+            <div class="org">Soften Technology · Ernakulam, India</div>
+            <ul>
+              <li>Configured Windows servers and Cisco VLAN, VTP, RIP v2, EIGRP, OSPF, NAT and ACLs.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. EDUCATION -->
+<section class="band" id="education" aria-labelledby="h-edu">
+  <div class="container">
+    <div class="card-panel edu-panel reveal">
+      <div class="panel-inner edu-copy">
+        <h2 class="tt" id="h-edu"><span class="h-ico"><svg class="if"><use href="#i-cap"/></svg></span>Education</h2>
+        <div class="edu-degree">B.E. Computer Science Engineering</div>
+        <div class="edu-univ">Anna University, Chennai · 2013 to 2017 </div>
+        <div class="edu-divider"></div>
+        <div class="edu-sub"><span class="badge">✓</span><span>Training &amp; Certifications</span></div>
+        <ul class="edu-list">
+          <li>CCNA Training — Soften Technology</li>
+          <li>MCSE Training — Soften Technology</li>
+          <li>AWS Cloud Services – Personal Lab & Practical Projects</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. KEY PROJECTS -->
+<section class="band" id="projects" aria-labelledby="h-proj">
+  <div class="container">
+    <div class="card-panel accent-corner reveal">
+      <div class="panel-inner">
+        <h2 class="tt" id="h-proj"><span class="h-ico"><svg class="i"><use href="#i-bulb"/></svg></span>Key Projects</h2>
+        <div class="projects-row">
+          <div class="proj">
+            <div class="proj-orb"><svg class="i"><use href="#i-cloud"/></svg></div>
+            <b>Government IT Support at Scale</b>
+            <p>Supported 500+ users across KSITM departments, streamlining e-District and e-Office workflows with fewer recurring issues.</p>
+          </div>
+          <div class="proj">
+            <div class="proj-orb"><svg class="i"><use href="#i-shield"/></svg></div>
+            <b>Election Network &amp; DSC Rollout</b>
+            <p>Designed and deployed the Election Control Center &amp; Vote Counting Center network and rolled out Digital Signature Certificates.</p>
+          </div>
+          <div class="proj">
+            <div class="proj-orb"><svg class="i"><use href="#i-box"/></svg></div>
+            <b>ERP System Enhancement (AMC)</b>
+            <p>Managed NewPoint, Osus, and inventory systems while executing end-to-end AMC ERP testing prior to live deployment.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. ACHIEVEMENTS -->
+<section class="band" id="achievements" aria-labelledby="h-ach">
+  <div class="container">
+    <div class="card-panel ach-panel reveal">
+      <div class="panel-inner">
+        <h2 class="tt" id="h-ach"><span class="h-ico"><svg class="if"><use href="#i-trophy"/></svg></span>Achievements</h2>
+        <ul class="ach-list">
+          <li><span class="ck">✓</span><span>Appreciation from District Collectors P.B. Nooh IAS &amp; Dr. Divya S. Iyer IAS</span></li>
+          <li><span class="ck">✓</span><span>Ministerial recognition for technical support to the ABCD program</span></li>
+          <li><span class="ck">✓</span><span>Supported 500+ government users across multiple departments</span></li>
+          <li><span class="ck">✓</span><span>Tested and validated AMC ERP system before production rollout</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. CORE COMPETENCIES -->
+<section class="band" id="competencies" aria-labelledby="h-comp">
+  <div class="container">
+    <div class="card-panel accent-corner reveal">
+      <div class="panel-inner">
+        <h2 class="tt" id="h-comp"><span class="h-ico"><svg class="if"><use href="#i-star"/></svg></span>Core Competencies</h2>
+        <div class="comp-grid">
+          <div class="cp-card"><svg class="i"><use href="#i-wrench"/></svg><b>Problem Solving</b><span>Root-cause troubleshooting</span></div>
+          <div class="cp-card"><svg class="i"><use href="#i-chat"/></svg><b>User Training</b><span>Clear department onboarding</span></div>
+          <div class="cp-card"><svg class="i"><use href="#i-users"/></svg><b>Developer Collaboration</b><span>Testing &amp; ERP feedback loops</span></div>
+          <div class="cp-card"><svg class="i"><use href="#i-globe"/></svg><b>5 Languages</b><span>EN · ML · TA · HI · AR</span></div>
+          <div class="cp-card"><svg class="i"><use href="#i-server"/></svg><b>High Availability Support</b><span>Zero-downtime mindset</span></div>
+          <div class="cp-card"><svg class="i"><use href="#i-chart"/></svg><b>Continuous Learning</b><span>Cloud &amp; modern infra</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. CAREER GOALS -->
+<section class="band" id="goals" aria-labelledby="h-goals">
+  <div class="container">
+    <div class="card-panel goals-panel reveal">
+      <div class="panel-inner goals-copy">
+        <h2 class="tt" id="h-goals"><span class="h-ico"><svg class="i"><use href="#i-target"/></svg></span>Career Goals</h2>
+        <p>To grow as a Senior IT Infrastructure Engineer/ DevOps Engineer, contribute to reliable cloud and network projects, and support business digital transformation across GCC.</p>
+        <a class="goals-pill" href="#contact">Build a Smarter, More Connected Future</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. CONTACT ME -->
+<section class="band" id="contact" aria-labelledby="h-ct">
+  <div class="container">
+    <div class="card-panel contact-panel reveal">
+      <div class="contact-wrap">
+        <div class="contact-left">
+          <h2 class="tt" id="h-ct"><span class="h-ico"><svg class="i"><use href="#i-mail"/></svg></span>Contact Me</h2>
+          <ul class="contact-list">
+            <li><span class="c-ico"><svg class="if"><use href="#i-phone"/></svg></span><a href="tel:+966532267922">+966 53 226 7922</a></li>
+            <li><span class="c-ico"><svg class="if"><use href="#i-phone"/></svg></span><a href="tel:+919961611587">+91 99616 11587</a></li>
+            <li><span class="c-ico"><svg class="i"><use href="#i-mail"/></svg></span><a href="mailto:sarathvs2015@gmail.com">sarathvs2015@gmail.com</a></li>
+            <li><span class="c-ico"><svg class="if"><use href="#i-pin"/></svg></span><span>Jeddah, Saudi Arabia</span></li>
+            <li><span class="c-ico"><svg class="if"><use href="#i-in"/></svg></span><a href="https://linkedin.com/in/sarath-vs-5287a21b7/" target="_blank" rel="noopener">linkedin.com/in/sarath-vs-5287a21b7</a></li>
+          </ul>
+          <ul class="langs-mini" aria-label="Languages">
+            <li>English</li><li>Malayalam</li><li>Tamil</li><li>Hindi</li><li>Arabic</li>
+          </ul>
+        </div>
+        <div class="contact-right">
+          <div class="qr-box">
+            <a href="https://linkedin.com/in/sarath-vs-5287a21b7/" target="_blank" rel="noopener" title="Scan or click to open LinkedIn profile">
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&amp;margin=0&amp;data=https%3A%2F%2Flinkedin.com%2Fin%2Fsarath-vs-5287a21b7%2F" alt="QR Code for Sarath Surendran LinkedIn profile">
+            </a>
+          </div>
+          <span>Let's Connect</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. THANK YOU -->
+<section class="thanks-band" aria-label="Thank you">
+  <svg class="thanks-sky" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g fill="#0c2f6e">
+      <rect x="0" y="96" width="32" height="44"/><rect x="38" y="72" width="36" height="68"/>
+      <rect x="82" y="88" width="28" height="52"/><rect x="116" y="64" width="42" height="76"/>
+      <rect x="166" y="82" width="26" height="58"/>
+      <path d="M204 140 L214 26 Q228 12 242 26 L252 140 Z M221 52 Q228 36 235 52 V76 H221 Z" fill-rule="evenodd"/>
+      <rect x="264" y="76" width="44" height="64"/><rect x="318" y="92" width="30" height="48"/>
+      <rect x="358" y="106" width="48" height="34"/><rect x="418" y="118" width="76" height="22"/>
+      <rect x="510" y="124" width="180" height="16"/><rect x="706" y="114" width="64" height="26"/>
+      <rect x="784" y="96" width="42" height="44"/><rect x="836" y="78" width="38" height="62"/>
+      <rect x="884" y="100" width="30" height="40"/>
+      <path d="M926 140 L936 44 L946 14 L956 44 L966 140 Z"/>
+      <rect x="978" y="70" width="42" height="70"/><rect x="1030" y="86" width="34" height="54"/>
+      <rect x="1074" y="62" width="46" height="78"/><rect x="1130" y="82" width="32" height="58"/>
+      <rect x="1168" y="98" width="32" height="42"/>
+    </g>
+  </svg>
+  <div class="thanks-copy">
+    <h2>Thank You!</h2>
+    <p>For your time and consideration</p>
+    <div class="thanks-rule"></div>
+  </div>
+</section>
+
+<!-- 12. SIGNATURE / GLOBE FOOTER -->
+<footer class="globe-footer" aria-label="Signature">
+  <div class="container">
+    <div class="globe-inner">
+      <div class="sign-box">
+        <span class="role">IT Engineer</span>
+        <b>Sarath Surendran</b>
+        <span class="yr">2026</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Smooth reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach((el) => io.observe(el));
+
+  // Highlight active nav link while scrolling
+  const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+  const sections = navLinks.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  window.addEventListener('scroll', () => {
+    let current = '';
+    for (const sec of sections) {
+      if (window.scrollY + 140 >= sec.offsetTop) current = sec.id;
+    }
+    navLinks.forEach((a) => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current && !a.classList.contains('nav-cta'));
+    });
+  }, { passive: true });
+</script>
+</body>
+</html>
